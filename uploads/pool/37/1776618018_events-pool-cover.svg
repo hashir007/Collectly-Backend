@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a148c"/>
+      <stop offset="50%" style="stop-color:#6a1b9a"/>
+      <stop offset="100%" style="stop-color:#7b1fa2"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.08)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.3)"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#shine)"/>
+  <circle cx="355" cy="48" r="115" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="45" cy="275" r="95" fill="rgba(255,255,255,0.04)"/>
+  <path d="M200,115 L212,152 L252,152 L220,174 L232,211 L200,189 L168,211 L180,174 L148,152 L188,152 Z"
+           fill="rgba(255,255,255,0.32)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+           <circle cx="200" cy="237" r="7" fill="rgba(255,255,255,0.28)"/>
+  <rect x="0" y="245" width="400" height="55" fill="rgba(0,0,0,0.38)"/>
+  <rect x="0" y="245" width="400" height="1" fill="#ce93d8" opacity="0.6"/>
+  <text x="200" y="272"
+    font-family="'Segoe UI', Arial, sans-serif"
+    font-size="15" font-weight="700" fill="white"
+    text-anchor="middle" filter="url(#shadow)" letter-spacing="0.3">Strictly Family Civil War</text>
+  <text x="200" y="291"
+    font-family="'Segoe UI', Arial, sans-serif"
+    font-size="11" fill="#ce93d8"
+    text-anchor="middle" opacity="0.9">Goal: $473</text>
+  <text x="16" y="22"
+    font-family="'Segoe UI', Arial, sans-serif"
+    font-size="10" fill="rgba(255,255,255,0.4)" letter-spacing="2">COLLECTLY</text>
+</svg>

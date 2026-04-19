@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, type, format, defaultBuy_in_amount, goal_amount, status, ownerID, description, photo_id, is_private, total_contributed FROM pools LIMIT 20;\")",
+      "Bash(where mysql *)",
+      "Read(//c/Program Files/MySQL/MySQL Server 8.0/bin/**)",
+      "Read(//c/Program Files/MySQL//**)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, type, format, defaultBuy_in_amount, goal_amount, status, ownerID, photo_id, is_private, total_contributed FROM pools LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, firstName, lastName, email FROM users LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SHOW TABLES;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, type, format, defaultBuy_in_amount, goal_amount, status, ownerID, photo_id, is_private, total_contributed FROM pools WHERE id > 88 LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, firstName, lastName, email FROM user LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, poolID, memberID, total_contributed FROM pools_members LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT * FROM pools_types;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT * FROM pools_formats;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, original_name, type FROM files ORDER BY id DESC LIMIT 30;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, type, format, defaultBuy_in_amount, goal_amount, status, ownerID, photo_id, description, total_contributed FROM pools WHERE id >= 95 ORDER BY id;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, poolID, memberID, total_contributed FROM pools_members WHERE poolID IN \\(95, 100, 108, 112, 113, 114, 115\\) LIMIT 30;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, poolID, memberID, amount, status, total FROM pools_payments LIMIT 15;\")",
+      "Bash(xargs grep *)",
+      "Bash(node scripts/seed-professional-data.js)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly -e \"SELECT id, name, defaultBuy_in_amount, goal_amount, photo_id, description FROM pools WHERE id IN \\(95, 100, 101, 107, 112, 126, 136\\) ORDER BY id;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly --default-character-set=utf8mb4 -e \"SELECT id, description FROM pools WHERE id IN \\(101, 112\\) ORDER BY id;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly --default-character-set=utf8mb4 -e \"SELECT id, name, photo_id, type, format FROM pools WHERE id IN \\(28,29,31,36,37,46,47,52,55,73,90,91\\) ORDER BY id;\")",
+      "Bash(node scripts/seed-remaining-pools.js)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -p'TomorrowNeverDies88!@#' collectly --default-character-set=utf8mb4 -e \"SELECT id, name, description, defaultBuy_in_amount, goal_amount, photo_id FROM pools WHERE id IN \\(33, 53\\);\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
